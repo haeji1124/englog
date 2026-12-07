@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>잉글로그 소개 영상</title>
+<meta name="description" content="하루 10분, 포근한 영어 습관. 잉글로그 30초 소개 영상">
+<link rel="icon" href="../icon-192.png">
+<style>
+  :root { color-scheme: light; --cocoa: #573d30; --soft: #78604f; --honey: #ffd67e; --paper: #fffefc; }
+  * { box-sizing: border-box; margin: 0; }
+  body {
+    min-height: 100vh; padding: 32px 16px 48px; color: var(--cocoa); word-break: keep-all;
+    font: 17px/1.7 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', system-ui, sans-serif;
+    background: linear-gradient(#e4f1fb, #f3f8ec 60%);
+  }
+  main { max-width: 960px; margin: 0 auto; }
+  h1 { font-size: clamp(30px, 6vw, 44px); line-height: 1.2; }
+  .lead { margin-top: 6px; color: var(--soft); }
+  video { display: block; width: 100%; margin-top: 22px; border-radius: 24px; background: #dfe9d6; box-shadow: 0 10px 28px rgb(112 84 52 / 0.15); }
+  .card { margin-top: 22px; padding: 22px 22px 24px; border-radius: 26px; background: var(--paper); box-shadow: 0 6px 18px rgb(112 84 52 / 0.08); }
+  .card ul { padding-left: 20px; margin-top: 8px; }
+  .card li + li { margin-top: 4px; }
+  h2 { font-size: 21px; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
+  .links a { display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px; border-radius: 999px; color: var(--cocoa); font-weight: 700; text-decoration: none; background: var(--paper); border: 1.5px solid #a18c7c; }
+  .links a.main { background: var(--honey); border-color: var(--honey); }
+</style>
+</head>
+<body>
+<main>
+  <h1>잉글로그</h1>
+  <p class="lead">하루 10분, 포근한 영어 습관 · 30초 소개 영상</p>
+  <video src="englog-intro.mp4" poster="poster.jpg" controls playsinline preload="metadata"></video>
+  <div class="links">
+    <a class="main" href="../">앱 열기</a>
+    <a href="https://github.com/haeji1124/englog">GitHub 저장소</a>
+  </div>
+  <section class="card">
+    <h2>무엇을 하나요</h2>
+    <p>영어 표현 루틴 체크, 영어 일기, AI 첨삭, 말하기 연습 결과를 하루 단위로 한곳에 모으고, 대시보드로 꾸준함과 점수 변화를 보여 줘요.</p>
+    <ul>
+      <li>부탁 문장과 일기를 버튼 하나로 복사하거나 ChatGPT · Claude 앱으로 보내요.</li>
+      <li>AI 답을 붙여 넣으면 첨삭본과 점수(문법 · 어휘 · 자연스러움)로 나눠 저장해요.</li>
+      <li>첨삭본을 외워 말하고, 억양 · 끊어 읽기 · 발음 점수를 남겨요.</li>
+      <li>기록은 기기 안과 내 GitHub 비공개 저장소에만 있어요.</li>
+    </ul>
+  </section>
+</main>
+</body>
+</html>
